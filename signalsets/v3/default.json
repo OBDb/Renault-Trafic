@@ -26,7 +26,7 @@
   ]},
 { "hdr": "740", "rax": "760", "cmd": {"22": "4B04"}, "freq": 0.25, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
-    {"id": "TRAFIC_VSS", "path": "Movement", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "kilometersPerHour" }, "name": "Vehicle speed"}
+    {"id": "TRAFIC_VSS", "path": "Movement", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed"}
   ]},
 { "hdr": "740", "rax": "760", "cmd": {"22": "4B06"}, "freq": 1, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
@@ -141,7 +141,7 @@
   ]},
 { "hdr": "743", "rax": "763", "cmd": {"22": "0207"}, "freq": 30, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
-    {"id": "TRAFIC_ODO_KM", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer"}
+    {"id": "TRAFIC_ODO_KM", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "din": "C0", "dbg": true, "cmd": {"21": "64"}, "freq": 1,
   "signals": [
@@ -156,8 +156,8 @@
 { "hdr": "7E0", "rax": "7E8", "din": "C0", "dbg": true, "cmd": {"21": "A0"}, "freq": 0.25,
   "signals": [
     {"id": "TRAFIC_IDLE_SPD_REFERENCE_7E0", "path": "Movement", "fmt": {"bix": 64,  "len": 16, "max": 32767, "min": -32768,                "sign": true, "unit": "rpm"               }, "name": "Idle speed reference"},
-    {"id": "TRAFIC_RPM",                    "path": "Movement", "fmt": {"bix": 80,  "len": 16, "max": 32767, "min": -32768,                "sign": true, "unit": "rpm"               }, "name": "Engine speed"},
-    {"id": "TRAFIC_VSS_7E0_2",              "path": "Movement", "fmt": {"bix": 96,  "len": 16, "max": 327,   "min": -327,   "div": 100,    "sign": true, "unit": "kilometersPerHour" }, "name": "Vehicle speed"},
+    {"id": "TRAFIC_RPM",                    "path": "Movement", "fmt": {"bix": 80,  "len": 16, "max": 32767, "min": -32768,                "sign": true, "unit": "rpm"               }, "name": "Engine speed",                       "suggestedMetric": "engineSpeed"},
+    {"id": "TRAFIC_VSS_7E0_2",              "path": "Movement", "fmt": {"bix": 96,  "len": 16, "max": 327,   "min": -327,   "div": 100,    "sign": true, "unit": "kilometersPerHour" }, "name": "Vehicle speed",                      "suggestedMetric": "speed"},
     {"id": "TRAFIC_VSS_RPM_RAT",            "path": "Movement", "fmt": {"bix": 216, "len": 16, "max": 0.327, "min": -0.327, "div": 100000, "sign": true, "unit": "scalar"            }, "name": "Vehicle speed / engine speed ratio"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "din": "C0", "dbg": true, "cmd": {"21": "A1"}, "freq": 5,
@@ -236,7 +236,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2003"}, "freq": 0.25, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
-    {"id": "TRAFIC_VSS_7E0", "path": "Movement", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "kilometersPerHour" }, "name": "Vehicle speed"}
+    {"id": "TRAFIC_VSS_7E0", "path": "Movement", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2004"}, "freq": 0.25, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
