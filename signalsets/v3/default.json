@@ -538,6 +538,10 @@
   "signals": [
     {"id": "TRAFIC_PARK_NEUTRAL_POS", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Park/neutral position"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dbg": true, "cmd": {"22": "20DC"}, "freq": 1,
+  "signals": [
+    {"id": "TRAFIC_SWIRL_FLAP_7E0", "path": "Engine", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "offon" }, "name": "With swirl flap"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "210E"}, "freq": 1, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
     {"id": "TRAFIC_NUM_ROT_ENG", "path": "Engine", "fmt": { "len": 32, "max": 4294967295, "add": 2147483648, "sign": true, "unit": "unknown" }, "name": "Number of rotation of engine"}
