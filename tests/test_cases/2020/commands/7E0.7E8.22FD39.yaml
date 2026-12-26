@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.22FD39
+test_cases:
+- expected_values:
+    TRAFIC_FUEL_FLOW_CORR_CYL_2: -0.43
+  response: 7E80562FD39FFD5
+- expected_values:
+    TRAFIC_FUEL_FLOW_CORR_CYL_2: -0.41
+  response: 7E80562FD39FFD7
+- expected_values:
+    TRAFIC_FUEL_FLOW_CORR_CYL_2: -0.38
+  response: 7E80562FD39FFDA
+- expected_values:
+    TRAFIC_FUEL_FLOW_CORR_CYL_2: -0.37
+  response: 7E80562FD39FFDB
+- expected_values:
+    TRAFIC_FUEL_FLOW_CORR_CYL_2: -0.33
+  response: 7E80562FD39FFDF
+- expected_values:
+    TRAFIC_FUEL_FLOW_CORR_CYL_2: -0.32
+  response: 7E80562FD39FFE0
+- expected_values:
+    TRAFIC_FUEL_FLOW_CORR_CYL_2: -0.31
+  response: 7E80562FD39FFE1

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222477
+test_cases:
+- expected_values:
+    TRAFIC_1ST_INLET_VLV: 1
+  response: '7E80462247701'

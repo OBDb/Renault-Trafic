@@ -1,0 +1,7 @@
+command_id: 7E0.7E8.222170
+test_cases:
+- expected_values:
+    TRAFIC_AUTO_EMERGENCY: 0
+    TRAFIC_CHANGE_VSS_UNIT_7E0: 0
+    TRAFIC_STOP_WARN_LIGHT: 0
+  response: '7E80462217000'

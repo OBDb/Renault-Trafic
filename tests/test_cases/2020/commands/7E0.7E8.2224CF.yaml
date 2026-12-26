@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2224CF
+test_cases:
+- expected_values:
+    TRAFIC_POTENTIOMETER_EGR: 13.9
+  response: 7E8056224CF0116

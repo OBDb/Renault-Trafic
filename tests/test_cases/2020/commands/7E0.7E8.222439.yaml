@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.222439
+test_cases:
+- expected_values:
+    TRAFIC_T_UP_TURBINE: 132.1
+  response: 7E8056224390FD3
+- expected_values:
+    TRAFIC_T_UP_TURBINE: 135.7
+  response: 7E8056224390FF7
+- expected_values:
+    TRAFIC_T_UP_TURBINE: 139.1
+  response: '7E8056224391019'

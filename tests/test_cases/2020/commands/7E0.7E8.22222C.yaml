@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22222C
+test_cases:
+- expected_values:
+    TRAFIC_CLU_START_TRAVEL: 0
+  response: 7E80462222C00

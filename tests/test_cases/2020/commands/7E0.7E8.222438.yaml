@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222438
+test_cases:
+- expected_values:
+    TRAFIC_TURBINE_UP_T: 700
+  response: '7E8056224382602'

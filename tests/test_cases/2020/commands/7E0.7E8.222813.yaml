@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222813
+test_cases:
+- expected_values:
+    TRAFIC_POST_INJ_PHASING: 0
+  response: '7E8056228138000'

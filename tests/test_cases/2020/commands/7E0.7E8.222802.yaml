@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222802
+test_cases:
+- expected_values:
+    TRAFIC_RAIL_P_SETTING: 300
+  response: 7E805622802012C

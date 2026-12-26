@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22FDE5|din=C0
+test_cases:
+- expected_values:
+    TRAFIC_AFTER_IGN: 1
+  response: 7E80462FDE501

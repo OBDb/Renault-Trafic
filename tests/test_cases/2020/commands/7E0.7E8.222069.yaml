@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.222069
+test_cases:
+- expected_values:
+    TRAFIC_ENG_TQ_REFERENCE: 33.46875
+  response: 7E805622069042F
+- expected_values:
+    TRAFIC_ENG_TQ_REFERENCE: 33.84375
+  response: 7E805622069043B
+- expected_values:
+    TRAFIC_ENG_TQ_REFERENCE: 33.96875
+  response: 7E805622069043F
+- expected_values:
+    TRAFIC_ENG_TQ_REFERENCE: 34.1875
+  response: '7E8056220690446'
+- expected_values:
+    TRAFIC_ENG_TQ_REFERENCE: 34.5
+  response: '7E8056220690450'
+- expected_values:
+    TRAFIC_ENG_TQ_REFERENCE: 34.59375
+  response: '7E8056220690453'
+- expected_values:
+    TRAFIC_ENG_TQ_REFERENCE: 34.8125
+  response: 7E805622069045A
+- expected_values:
+    TRAFIC_ENG_TQ_REFERENCE: 35.78125
+  response: '7E8056220690479'
+- expected_values:
+    TRAFIC_ENG_TQ_REFERENCE: 36.3125
+  response: 7E805622069048A

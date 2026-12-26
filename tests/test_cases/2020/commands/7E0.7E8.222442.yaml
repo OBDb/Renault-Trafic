@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.222442
+test_cases:
+- expected_values:
+    TRAFIC_T_UP_PARTICLE_FLT: 133.8
+  response: 7E8056224420FE4
+- expected_values:
+    TRAFIC_T_UP_PARTICLE_FLT: 135.1
+  response: 7E8056224420FF1
+- expected_values:
+    TRAFIC_T_UP_PARTICLE_FLT: 141.5
+  response: '7E8056224421031'
+- expected_values:
+    TRAFIC_T_UP_PARTICLE_FLT: 142
+  response: '7E8056224421036'

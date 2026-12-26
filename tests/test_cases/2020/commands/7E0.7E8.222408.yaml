@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222408
+test_cases:
+- expected_values:
+    TRAFIC_EGR_VLV_OPENING: -4
+  response: 7E8056224087E70

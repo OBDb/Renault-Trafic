@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2224A9
+test_cases:
+- expected_values:
+    TRAFIC_KM_SINCE_SUCCESSFUL: 0
+  response: 7E8066224A9000000

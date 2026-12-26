@@ -1,0 +1,5 @@
+command_id: 740.760.224B0D
+test_cases:
+- expected_values:
+    TRAFIC_TRACTION_CTRL_ON_OFF: 0
+  response: 76004624B0D00

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2228C9
+test_cases:
+- expected_values:
+    TRAFIC_LOW_P_EGR_AIR_T: 100
+  response: 7E8056228C90E92

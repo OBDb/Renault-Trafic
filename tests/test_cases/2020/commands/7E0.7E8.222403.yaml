@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222403
+test_cases:
+- expected_values:
+    TRAFIC_TURBOCHARGING: 95
+  response: 7E805622403251C

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222035
+test_cases:
+- expected_values:
+    TRAFIC_CRUISE_CTRL_SETTING: 96
+  response: '7E80462203560'

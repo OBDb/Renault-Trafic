@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22259C
+test_cases:
+- expected_values:
+    TRAFIC_SWIRL_FLAP_POS: -1499.1692
+  response: 7E80562259C1000

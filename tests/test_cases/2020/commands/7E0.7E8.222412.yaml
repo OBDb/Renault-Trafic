@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.222412
+test_cases:
+- expected_values:
+    TRAFIC_INLET_AIR_FLOW: 389
+  response: 7E8056224120F32
+- expected_values:
+    TRAFIC_INLET_AIR_FLOW: 391.1
+  response: 7E8056224120F47
+- expected_values:
+    TRAFIC_INLET_AIR_FLOW: 392.2
+  response: 7E8056224120F52
+- expected_values:
+    TRAFIC_INLET_AIR_FLOW: 392.5
+  response: 7E8056224120F55
+- expected_values:
+    TRAFIC_INLET_AIR_FLOW: 393.3
+  response: 7E8056224120F5D
+- expected_values:
+    TRAFIC_INLET_AIR_FLOW: 394.5
+  response: 7E8056224120F69
+- expected_values:
+    TRAFIC_INLET_AIR_FLOW: 394.8
+  response: 7E8056224120F6C
+- expected_values:
+    TRAFIC_INLET_AIR_FLOW: 394.9
+  response: 7E8056224120F6D

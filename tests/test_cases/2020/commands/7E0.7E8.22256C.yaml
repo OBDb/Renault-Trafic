@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22256C
+test_cases:
+- expected_values:
+    TRAFIC_EXH_AIR_FLAP_OFFSET: 20.5
+  response: 7E80562256C019A

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222542
+test_cases:
+- expected_values:
+    TRAFIC_PARTICLE_FLT_P_DIFF: 5
+  response: '7E8056225428005'

@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.22244D
+test_cases:
+- expected_values:
+    TRAFIC_DAMPER_VLV_UP_T: 53.7
+  response: 7E80562244D0CC3
+- expected_values:
+    TRAFIC_DAMPER_VLV_UP_T: 54.7
+  response: 7E80562244D0CCD
+- expected_values:
+    TRAFIC_DAMPER_VLV_UP_T: 55
+  response: 7E80562244D0CD0
+- expected_values:
+    TRAFIC_DAMPER_VLV_UP_T: 55.4
+  response: 7E80562244D0CD4
+- expected_values:
+    TRAFIC_DAMPER_VLV_UP_T: 56.2
+  response: 7E80562244D0CDC
+- expected_values:
+    TRAFIC_DAMPER_VLV_UP_T: 56.8
+  response: 7E80562244D0CE2

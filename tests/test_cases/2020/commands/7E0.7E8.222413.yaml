@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.222413
+test_cases:
+- expected_values:
+    TRAFIC_AIR_FLOW_REFERENCE: 220.3
+  response: 7E805622413089B
+- expected_values:
+    TRAFIC_AIR_FLOW_REFERENCE: 220.4
+  response: 7E805622413089C
+- expected_values:
+    TRAFIC_AIR_FLOW_REFERENCE: 220.6
+  response: 7E805622413089E

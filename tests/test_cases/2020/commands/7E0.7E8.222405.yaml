@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222405
+test_cases:
+- expected_values:
+    TRAFIC_DAMPER_VLV_SETPOINT: 94.9892
+  response: 7E805622405879A

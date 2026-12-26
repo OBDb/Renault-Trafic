@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.22FD86
+test_cases:
+- expected_values:
+    TRAFIC_TURBINE_UP_P_SENS_V: 1104.4
+  response: 7E80562FD861592
+- expected_values:
+    TRAFIC_TURBINE_UP_P_SENS_V: 1114.2
+  response: 7E80562FD8615C3
+- expected_values:
+    TRAFIC_TURBINE_UP_P_SENS_V: 1119.2
+  response: 7E80562FD8615DC
+- expected_values:
+    TRAFIC_TURBINE_UP_P_SENS_V: 1124
+  response: 7E80562FD8615F4
+- expected_values:
+    TRAFIC_TURBINE_UP_P_SENS_V: 1133.8
+  response: 7E80562FD861625
+- expected_values:
+    TRAFIC_TURBINE_UP_P_SENS_V: 1138.6
+  response: 7E80562FD86163D
+- expected_values:
+    TRAFIC_TURBINE_UP_P_SENS_V: 1246
+  response: 7E80562FD861856

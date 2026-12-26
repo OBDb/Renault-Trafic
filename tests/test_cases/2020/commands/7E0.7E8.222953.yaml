@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222953
+test_cases:
+- expected_values:
+    TRAFIC_STOP_START_FUNCTION: 0
+  response: '7E80462295300'

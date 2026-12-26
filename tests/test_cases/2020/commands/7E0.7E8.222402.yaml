@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.222402
+test_cases:
+- expected_values:
+    TRAFIC_BOOST_P_REFERENCE: 1027
+  response: '7E8056224020403'
+- expected_values:
+    TRAFIC_BOOST_P_REFERENCE: 1028
+  response: '7E8056224020404'

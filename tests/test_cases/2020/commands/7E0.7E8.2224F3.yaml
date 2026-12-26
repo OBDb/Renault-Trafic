@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2224F3
+test_cases:
+- expected_values:
+    TRAFIC_EXH_GAS_T_SENS: 112.3
+  response: 7E8056224F30F0D
+- expected_values:
+    TRAFIC_EXH_GAS_T_SENS: 112.6
+  response: 7E8056224F30F10
+- expected_values:
+    TRAFIC_EXH_GAS_T_SENS: 113.5
+  response: 7E8056224F30F19
