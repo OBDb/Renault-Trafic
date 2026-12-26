@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22FD9E
+test_cases:
+- expected_values:
+    TRAFIC_AIR_REGULATION_CUT_OFF: 0
+  response: 7E80562FD9E0000

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222281
+test_cases:
+- expected_values:
+    TRAFIC_CARBON_MATERIAL_RATE: 0
+  response: 7E807622281828F5C29

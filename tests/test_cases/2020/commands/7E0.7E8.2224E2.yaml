@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2224E2
+test_cases:
+- expected_values:
+    TRAFIC_EXH_SYSTEM_FLOW: 0.01264
+  response: 7E8056224E204F0
+- expected_values:
+    TRAFIC_EXH_SYSTEM_FLOW: 0.01268
+  response: 7E8056224E204F4
+- expected_values:
+    TRAFIC_EXH_SYSTEM_FLOW: 0.01276
+  response: 7E8056224E204FC

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222578
+test_cases:
+- expected_values:
+    TRAFIC_FIRST_OFFSET_EXH_AIR: 92.15
+  response: '7E8056225780733'

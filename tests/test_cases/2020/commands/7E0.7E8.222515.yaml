@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222515
+test_cases:
+- expected_values:
+    TRAFIC_INTERNAL_T_SENS: 0
+  response: 7E8056225150AAA

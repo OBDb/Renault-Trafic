@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22216A
+test_cases:
+- expected_values:
+    TRAFIC_NUM_STARTING_2: 9012
+  response: 7E80662216A002334

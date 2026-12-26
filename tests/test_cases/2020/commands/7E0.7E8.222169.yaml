@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222169
+test_cases:
+- expected_values:
+    TRAFIC_NUM_STARTING_3: 8101
+  response: 7E806622169001FA5

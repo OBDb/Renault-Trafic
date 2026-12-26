@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22257C
+test_cases:
+- expected_values:
+    TRAFIC_LOW_P_EGR_POS: 0
+  response: 7E80562257C8000

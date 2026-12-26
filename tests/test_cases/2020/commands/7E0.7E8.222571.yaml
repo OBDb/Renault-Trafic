@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222571
+test_cases:
+- expected_values:
+    TRAFIC_EXH_FLAP_LOW_SETTING: 0
+  response: '7E80462257100'

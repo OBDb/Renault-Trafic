@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.222067|din=C0
+test_cases:
+- expected_values:
+    TRAFIC_GROSS_ENG_TQ: 33.53125
+  response: '7E8056220670431'
+- expected_values:
+    TRAFIC_GROSS_ENG_TQ: 34.125
+  response: '7E8056220670444'
+- expected_values:
+    TRAFIC_GROSS_ENG_TQ: 34.46875
+  response: 7E805622067044F
+- expected_values:
+    TRAFIC_GROSS_ENG_TQ: 34.5625
+  response: '7E8056220670452'
+- expected_values:
+    TRAFIC_GROSS_ENG_TQ: 35.34375
+  response: 7E805622067046B

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222174
+test_cases:
+- expected_values:
+    TRAFIC_ADAPTIVE_CRUISE_CTRL: 0
+  response: '7E80462217400'

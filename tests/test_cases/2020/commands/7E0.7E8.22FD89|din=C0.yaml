@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22FD89|din=C0
+test_cases:
+- expected_values:
+    TRAFIC_FUEL_T_SENS_V: 1.0116
+  response: 7E80562FD8913C2
+- expected_values:
+    TRAFIC_FUEL_T_SENS_V: 1.0164
+  response: 7E80562FD8913DA
+- expected_values:
+    TRAFIC_FUEL_T_SENS_V: 1.0262
+  response: 7E80562FD89140B

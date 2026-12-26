@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222589
+test_cases:
+- expected_values:
+    TRAFIC_FIRST_OFFSET_CLOSED_SWIRL: 10.1503
+  response: 7E80562258900D0

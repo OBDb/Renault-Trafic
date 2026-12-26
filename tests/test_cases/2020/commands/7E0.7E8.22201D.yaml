@@ -1,0 +1,7 @@
+command_id: 7E0.7E8.22201D
+test_cases:
+- expected_values:
+    TRAFIC_THERMOPLUNGER_NO_1: 0
+    TRAFIC_THERMOPLUNGER_NO_2: 0
+    TRAFIC_THERMOPLUNGER_NO_3: 0
+  response: 7E80462201D00

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22280D
+test_cases:
+- expected_values:
+    TRAFIC_POST_INJ_FLOW: 0
+  response: 7E80562280D0000

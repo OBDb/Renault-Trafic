@@ -1,0 +1,5 @@
+command_id: 740.760.224B4A
+test_cases:
+- expected_values:
+    TRAFIC_TRAILER_PRESENT: 0
+  response: 76004624B4A00

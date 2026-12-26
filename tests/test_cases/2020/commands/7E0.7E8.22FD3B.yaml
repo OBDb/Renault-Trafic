@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.22FD3B
+test_cases:
+- expected_values:
+    TRAFIC_FUEL_FLOW_CORR_CYL_N_4: 0
+  response: 7E80562FD3B0000
+- expected_values:
+    TRAFIC_FUEL_FLOW_CORR_CYL_N_4: 0.02
+  response: 7E80562FD3B0002
+- expected_values:
+    TRAFIC_FUEL_FLOW_CORR_CYL_N_4: 0.05
+  response: 7E80562FD3B0005
+- expected_values:
+    TRAFIC_FUEL_FLOW_CORR_CYL_N_4: 0.06
+  response: 7E80562FD3B0006
+- expected_values:
+    TRAFIC_FUEL_FLOW_CORR_CYL_N_4: 0.09
+  response: 7E80562FD3B0009
+- expected_values:
+    TRAFIC_FUEL_FLOW_CORR_CYL_N_4: 0.1
+  response: 7E80562FD3B000A
+- expected_values:
+    TRAFIC_FUEL_FLOW_CORR_CYL_N_4: 0.19
+  response: 7E80562FD3B0013
+- expected_values:
+    TRAFIC_FUEL_FLOW_CORR_CYL_N_4: -0.07
+  response: 7E80562FD3BFFF9
+- expected_values:
+    TRAFIC_FUEL_FLOW_CORR_CYL_N_4: -0.05
+  response: 7E80562FD3BFFFB
+- expected_values:
+    TRAFIC_FUEL_FLOW_CORR_CYL_N_4: -0.02
+  response: 7E80562FD3BFFFE

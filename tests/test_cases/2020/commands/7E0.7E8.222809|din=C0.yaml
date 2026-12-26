@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.222809|din=C0
+test_cases:
+- expected_values:
+    TRAFIC_MAIN_INJ_FLOW: 3.3
+  response: 7E805622809014A
+- expected_values:
+    TRAFIC_MAIN_INJ_FLOW: 3.43
+  response: '7E8056228090157'
+- expected_values:
+    TRAFIC_MAIN_INJ_FLOW: 3.47
+  response: 7E805622809015B
+- expected_values:
+    TRAFIC_MAIN_INJ_FLOW: 3.51
+  response: 7E805622809015F
+- expected_values:
+    TRAFIC_MAIN_INJ_FLOW: 3.52
+  response: '7E8056228090160'

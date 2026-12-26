@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22F40B
+test_cases:
+- expected_values:
+    TRAFIC_ROUGH_TURBOCHARGING_P: 1050
+  response: 7E80462F40B69
+- expected_values:
+    TRAFIC_ROUGH_TURBOCHARGING_P: 1150
+  response: 7E80462F40B73

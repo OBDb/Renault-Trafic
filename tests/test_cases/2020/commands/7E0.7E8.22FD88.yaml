@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22FD88
+test_cases:
+- expected_values:
+    TRAFIC_PART_FLT_UP_T_SENS_V: 4589.2
+  response: 7E80562FD88B344
+- expected_values:
+    TRAFIC_PART_FLT_UP_T_SENS_V: 4594.2
+  response: 7E80562FD88B376
+- expected_values:
+    TRAFIC_PART_FLT_UP_T_SENS_V: 4599
+  response: 7E80562FD88B3A6

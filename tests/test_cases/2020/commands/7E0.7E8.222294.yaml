@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.222294
+test_cases:
+- expected_values:
+    TRAFIC_ENG_OIL_DILUTION_RAT: 2.04406
+  response: 7E8076222949B1A9FD1
+- expected_values:
+    TRAFIC_ENG_OIL_DILUTION_RAT: 2.0441
+  response: 7E8076222949B1AC531
+- expected_values:
+    TRAFIC_ENG_OIL_DILUTION_RAT: 2.04414
+  response: 7E8076222949B1AE7F1

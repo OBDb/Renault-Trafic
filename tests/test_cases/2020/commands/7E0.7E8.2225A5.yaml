@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2225A5
+test_cases:
+- expected_values:
+    TRAFIC_NUM_FAILED_REGEN: 2
+  response: 7E8056225A50002

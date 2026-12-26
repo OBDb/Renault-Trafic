@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22242C
+test_cases:
+- expected_values:
+    TRAFIC_SOOT_PARTICLE_FLT: 2.14
+  response: 7E80562242C00D6
+- expected_values:
+    TRAFIC_SOOT_PARTICLE_FLT: 2.15
+  response: 7E80562242C00D7

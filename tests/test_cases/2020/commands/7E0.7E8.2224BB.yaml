@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2224BB
+test_cases:
+- expected_values:
+    TRAFIC_KM_AFTER_REPLACING: 0
+  response: 7E8066224BB000000

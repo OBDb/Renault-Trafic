@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222006
+test_cases:
+- expected_values:
+    TRAFIC_MILEAGE: 90296
+  response: 7E8066220060160B8

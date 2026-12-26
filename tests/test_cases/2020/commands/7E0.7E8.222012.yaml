@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222012
+test_cases:
+- expected_values:
+    TRAFIC_ATMOSPHERIC_P_SENS_V: 3988
+  response: 7E8056220120F94

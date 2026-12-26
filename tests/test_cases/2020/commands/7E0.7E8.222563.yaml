@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222563
+test_cases:
+- expected_values:
+    TRAFIC_LOW_P_EGR_VLV_FIRST: 25.1808
+  response: '7E8056225630204'

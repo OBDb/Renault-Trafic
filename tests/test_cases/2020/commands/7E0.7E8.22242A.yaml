@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22242A
+test_cases:
+- expected_values:
+    TRAFIC_EGR_VLV_FIRST_OFFSET: 12.7856
+  response: 7E80562242A0106

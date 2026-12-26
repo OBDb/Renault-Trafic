@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22258D
+test_cases:
+- expected_values:
+    TRAFIC_FIRST_OFFSET_OPEN: 88.52235
+  response: 7E80562258D0716

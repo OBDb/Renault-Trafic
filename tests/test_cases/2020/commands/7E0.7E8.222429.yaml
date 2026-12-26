@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222429
+test_cases:
+- expected_values:
+    TRAFIC_LAST_EGR_VLV_OFFSET: 13.5664
+  response: '7E8056224290116'

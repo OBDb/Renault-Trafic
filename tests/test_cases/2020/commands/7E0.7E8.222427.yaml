@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222427
+test_cases:
+- expected_values:
+    TRAFIC_FIRST_OFFSET_DAMPER_VLV: 10.1016
+  response: 7E80562242700CF

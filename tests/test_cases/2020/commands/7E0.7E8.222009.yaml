@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222009
+test_cases:
+- expected_values:
+    TRAFIC_ATMOSPHERIC_P: 1010
+  response: 7E80562200903F2

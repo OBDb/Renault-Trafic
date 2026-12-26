@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.222448
+test_cases:
+- expected_values:
+    TRAFIC_P_UP_TURBINE: 1182
+  response: 7E805622448049E
+- expected_values:
+    TRAFIC_P_UP_TURBINE: 1183
+  response: 7E805622448049F

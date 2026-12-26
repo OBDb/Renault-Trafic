@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.222806
+test_cases:
+- expected_values:
+    TRAFIC_FUEL_FLOW: 5.11
+  response: 7E80562280601FF
+- expected_values:
+    TRAFIC_FUEL_FLOW: 5.3
+  response: '7E8056228060212'
+- expected_values:
+    TRAFIC_FUEL_FLOW: 5.32
+  response: '7E8056228060214'
+- expected_values:
+    TRAFIC_FUEL_FLOW: 5.46
+  response: '7E8056228060222'

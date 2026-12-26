@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.222447
+test_cases:
+- expected_values:
+    TRAFIC_FLOW_GAS_INSIDE: 52.4
+  response: 7E805622447020C
+- expected_values:
+    TRAFIC_FLOW_GAS_INSIDE: 52.5
+  response: 7E805622447020D
+- expected_values:
+    TRAFIC_FLOW_GAS_INSIDE: 52.7
+  response: 7E805622447020F
+- expected_values:
+    TRAFIC_FLOW_GAS_INSIDE: 52.9
+  response: '7E8056224470211'
+- expected_values:
+    TRAFIC_FLOW_GAS_INSIDE: 53.2
+  response: '7E8056224470214'
+- expected_values:
+    TRAFIC_FLOW_GAS_INSIDE: 53.3
+  response: '7E8056224470215'
+- expected_values:
+    TRAFIC_FLOW_GAS_INSIDE: 53.5
+  response: '7E8056224470217'
+- expected_values:
+    TRAFIC_FLOW_GAS_INSIDE: 54
+  response: 7E805622447021C

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222882
+test_cases:
+- expected_values:
+    TRAFIC_FUEL_PMP_RELAY: 1
+  response: '7E80462288201'

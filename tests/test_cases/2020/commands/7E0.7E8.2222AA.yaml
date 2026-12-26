@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2222AA
+test_cases:
+- expected_values:
+    TRAFIC_STARTER_WEAR_CNT: 0
+  response: 7E8066222AA000000

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22258B
+test_cases:
+- expected_values:
+    TRAFIC_LAST_OFFSET_CLOSED: 11.61429
+  response: 7E80562258B00EE

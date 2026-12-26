@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.22FDE9
+test_cases:
+- expected_values:
+    TRAFIC_FUEL_FLOW_SOLENOID: 1361
+  response: 7E80562FDE90551
+- expected_values:
+    TRAFIC_FUEL_FLOW_SOLENOID: 1371
+  response: 7E80562FDE9055B
+- expected_values:
+    TRAFIC_FUEL_FLOW_SOLENOID: 1382
+  response: 7E80562FDE90566
+- expected_values:
+    TRAFIC_FUEL_FLOW_SOLENOID: 1396
+  response: 7E80562FDE90574
+- expected_values:
+    TRAFIC_FUEL_FLOW_SOLENOID: 1399
+  response: 7E80562FDE90577
+- expected_values:
+    TRAFIC_FUEL_FLOW_SOLENOID: 1406
+  response: 7E80562FDE9057E
+- expected_values:
+    TRAFIC_FUEL_FLOW_SOLENOID: 1410
+  response: 7E80562FDE90582
+- expected_values:
+    TRAFIC_FUEL_FLOW_SOLENOID: 1420
+  response: 7E80562FDE9058C

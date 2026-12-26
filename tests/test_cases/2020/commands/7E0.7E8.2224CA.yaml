@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2224CA
+test_cases:
+- expected_values:
+    TRAFIC_AIR_INLET_FLAP_ABS: 88.816
+  response: 7E8056224CA071C

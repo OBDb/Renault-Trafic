@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22FD8A
+test_cases:
+- expected_values:
+    TRAFIC_RAIL_P_SENS_V: 1094.8
+  response: 7E80562FD8A1562
+- expected_values:
+    TRAFIC_RAIL_P_SENS_V: 1099.6
+  response: 7E80562FD8A157A
+- expected_values:
+    TRAFIC_RAIL_P_SENS_V: 1485.6
+  response: 7E80562FD8A1D04

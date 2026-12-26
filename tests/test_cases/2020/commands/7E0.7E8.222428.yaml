@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222428
+test_cases:
+- expected_values:
+    TRAFIC_LAST_OFFSET_DAMPER: 10.1504
+  response: 7E80562242800D0

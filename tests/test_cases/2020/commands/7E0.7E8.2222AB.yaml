@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2222AB
+test_cases:
+- expected_values:
+    TRAFIC_HIGH_P_PMP_CNT: 0
+  response: 7E8066222AB000000

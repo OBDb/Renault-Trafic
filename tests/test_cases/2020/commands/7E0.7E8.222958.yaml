@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222958
+test_cases:
+- expected_values:
+    TRAFIC_BAT_CHG: 90
+  response: 7E804622958B4

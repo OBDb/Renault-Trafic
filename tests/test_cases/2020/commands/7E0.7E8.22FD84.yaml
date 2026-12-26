@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22FD84
+test_cases:
+- expected_values:
+    TRAFIC_AIR_INLET_T_SENS_V: 1197.2
+  response: 7E80562FD841762
+- expected_values:
+    TRAFIC_AIR_INLET_T_SENS_V: 1202.2
+  response: 7E80562FD84177B
+- expected_values:
+    TRAFIC_AIR_INLET_T_SENS_V: 1216.8
+  response: 7E80562FD8417C4
+- expected_values:
+    TRAFIC_AIR_INLET_T_SENS_V: 1221.6
+  response: 7E80562FD8417DC
+- expected_values:
+    TRAFIC_AIR_INLET_T_SENS_V: 1226.6
+  response: 7E80562FD8417F5

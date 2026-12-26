@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.222801
+test_cases:
+- expected_values:
+    TRAFIC_RAIL_P: 299
+  response: 7E805622801012B
+- expected_values:
+    TRAFIC_RAIL_P: 300
+  response: 7E805622801012C

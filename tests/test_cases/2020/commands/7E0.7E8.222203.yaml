@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222203
+test_cases:
+- expected_values:
+    TRAFIC_FAULT_APPEARANCE_CNT: 0
+  response: '7E8056222030000'

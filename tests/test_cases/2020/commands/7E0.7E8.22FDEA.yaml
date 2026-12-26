@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22FDEA
+test_cases:
+- expected_values:
+    TRAFIC_FLOW_REGULATOR: 1393
+  response: 7E80562FDEA0571
+- expected_values:
+    TRAFIC_FLOW_REGULATOR: 1394
+  response: 7E80562FDEA0572
+- expected_values:
+    TRAFIC_FLOW_REGULATOR: 1395
+  response: 7E80562FDEA0573

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222569
+test_cases:
+- expected_values:
+    TRAFIC_EXH_AIR_FLAP_OCR: 0
+  response: '7E8056225698000'

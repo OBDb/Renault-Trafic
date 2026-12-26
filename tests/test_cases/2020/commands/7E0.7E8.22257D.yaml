@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22257D
+test_cases:
+- expected_values:
+    TRAFIC_SUP_V_EXH_AIR_FLAP: 0
+  response: 7E80562257D0000

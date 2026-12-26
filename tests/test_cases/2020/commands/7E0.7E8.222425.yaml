@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222425
+test_cases:
+- expected_values:
+    TRAFIC_FIRST_OFFSET_DAMPER: 88.6696
+  response: '7E8056224250719'

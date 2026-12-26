@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222417
+test_cases:
+- expected_values:
+    TRAFIC_DAMPER_VLV_SENS_V: 4442
+  response: 7E805622417115A

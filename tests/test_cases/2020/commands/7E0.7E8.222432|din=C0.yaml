@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222432|din=C0
+test_cases:
+- expected_values:
+    TRAFIC_PARTICLE_FLT_UP_T: 640
+  response: 7E80562243223AA

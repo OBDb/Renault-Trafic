@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22241E
+test_cases:
+- expected_values:
+    TRAFIC_TURBO_REGULATION: 0
+  response: 7E80462241E00
